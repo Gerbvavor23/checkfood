@@ -96,8 +96,6 @@ body {
 
 .header__cart-icon {
     position: relative;
-    display: flex;
-    align-items: center;
     width: 30px;
     height: 30px;
     background: url('cart.png') no-repeat center;
@@ -173,8 +171,6 @@ body {
 
 .hero__visual {
     flex: 0 1 50%;
-    display: flex;
-    justify-content: center;
 }
 
 .hero__image {
@@ -275,10 +271,6 @@ body {
     .header__search {
         padding: 8px;
         margin-right: 5px;
-    }
-
-    .header__search-input {
-        display: none;
     }
 
     .header__search-icon {
